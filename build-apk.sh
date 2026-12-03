@@ -12,6 +12,7 @@ mkdir -p build/manual/gen build/manual/classes build/manual/dex
 "$BT/aapt2" compile --dir app/src/main/res -o build/manual/res.zip
 "$BT/aapt2" link -o build/manual/unsigned.apk -I "$ANDROID_JAR" \
   --manifest app/src/main/AndroidManifest.xml \
+  --rename-manifest-package com.naim.dynamicisland \
   --java build/manual/gen \
   --min-sdk-version 28 --target-sdk-version 34 \
   --version-code 2 --version-name 1.0.1 \
