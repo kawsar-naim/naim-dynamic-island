@@ -1,0 +1,12 @@
+.gradle/
+build/
+app/build/
+local.properties
+tools/
+*.jks
+*.keystore
+keystore.properties
+Naim-Dynamic-Island.apk
+gradle.properties
+local.properties
+*.idsig
