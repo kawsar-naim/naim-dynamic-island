@@ -4,7 +4,7 @@ set -euo pipefail
 ANDROID_HOME="${ANDROID_HOME:-$HOME/Android/Sdk}"
 BT="$ANDROID_HOME/build-tools/34.0.0"
 ANDROID_JAR="$ANDROID_HOME/platforms/android-34/android.jar"
-OUT_APK="${OUT_APK:-$PWD/Naim-Dynamic-Island.apk}"
+OUT_APK="${OUT_APK:-$PWD/Dynamic-Island.apk}"
 
 rm -rf build/manual
 mkdir -p build/manual/gen build/manual/classes build/manual/dex

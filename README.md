@@ -1,4 +1,4 @@
-# Naim Dynamic Island
+# Dynamic Island
 
 A fresh Dynamic Island-style Android app built for Naim.
 
@@ -18,7 +18,7 @@ Download the latest APK from the GitHub Releases page of this repository, then i
 ## Setup
 
 1. Install the APK.
-2. Open **Naim Dynamic Island**.
+2. Open **Dynamic Island**.
 3. Allow **Display Over Other Apps**.
 4. Allow **Notification Access** for real OTP, media, call, and notification alerts.
 5. Tap **Start Island**.

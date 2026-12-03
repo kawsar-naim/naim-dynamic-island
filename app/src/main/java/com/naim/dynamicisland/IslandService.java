@@ -199,7 +199,7 @@ public class IslandService extends Service {
         PendingIntent pendingIntent = PendingIntent.getActivity(this, 0, openIntent,
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
         Notification notification = new Notification.Builder(this, CHANNEL_ID)
-                .setContentTitle("Naim Dynamic Island")
+                .setContentTitle("Dynamic Island")
                 .setContentText("Island is active")
                 .setSmallIcon(android.R.drawable.ic_dialog_info)
                 .setContentIntent(pendingIntent)

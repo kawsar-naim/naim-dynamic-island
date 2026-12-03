@@ -46,7 +46,7 @@ public class MainActivity extends Activity {
         root.setBackgroundColor(Color.rgb(8, 8, 12));
         scrollView.addView(root);
 
-        TextView title = text("Naim Dynamic Island", 26, Color.WHITE);
+        TextView title = text("Dynamic Island", 26, Color.WHITE);
         title.setGravity(Gravity.CENTER_HORIZONTAL);
         root.addView(title);
 
