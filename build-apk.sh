@@ -14,7 +14,7 @@ mkdir -p build/manual/gen build/manual/classes build/manual/dex
   --manifest app/src/main/AndroidManifest.xml \
   --java build/manual/gen \
   --min-sdk-version 28 --target-sdk-version 34 \
-  --version-code 1 --version-name 1.0 \
+  --version-code 2 --version-name 1.0.1 \
   build/manual/res.zip
 
 find app/src/main/java build/manual/gen -name '*.java' > build/manual/sources.txt
@@ -24,11 +24,12 @@ find build/manual/classes -name '*.class' > build/manual/classes.txt
 
 cp build/manual/unsigned.apk build/manual/with-dex.apk
 (cd build/manual/dex && zip -q ../with-dex.apk classes.dex)
-"$BT/zipalign" -f 4 build/manual/with-dex.apk build/manual/aligned.apk
+"$BT/zipalign" -p -f 4 build/manual/with-dex.apk build/manual/aligned.apk
 
 if [[ -n "${SIGNING_KEYSTORE:-}" && -n "${KS_PASS:-}" ]]; then
   "$BT/apksigner" sign --ks "$SIGNING_KEYSTORE" --ks-key-alias "${KEY_ALIAS:-naim}" \
     --ks-pass env:KS_PASS --key-pass env:KS_PASS \
+    --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true --v4-signing-enabled false \
     --out "$OUT_APK" build/manual/aligned.apk
 else
   cp build/manual/aligned.apk "$OUT_APK"
